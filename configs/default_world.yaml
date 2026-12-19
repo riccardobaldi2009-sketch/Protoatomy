@@ -1,0 +1,31 @@
+config:
+  screening_length: 1.5
+  repulsion_exponent: 12
+  saturation_scale: 0.2
+  saturation_cutoff: 2.0
+
+species:
+  - id: P_pos
+    symbol: "P+"
+    name: Primus
+    charge: 1.0
+    radius: 1.0
+    hardness: 0.5
+    polarizability: 0.3
+  - id: s_neg
+    symbol: "s-"
+    name: Secundus
+    charge: -0.6
+    radius: 0.7
+    hardness: 0.9
+    polarizability: 0.1
+  - id: Z_neu
+    symbol: "Z0"
+    name: Tertius
+    charge: 0.3
+    radius: 1.2
+    hardness: 0.2
+    polarizability: 0.8
+
+
+
